@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3800&pause=1200&color=A78BFA&center=true&vCenter=true&random=false&width=700&lines=🚀+Full+Stack+Engineer+—+2%2B+Years+%40+Technext+Limited;📊+Shipped+Greysheet+—+12M%2B+records+platform;💰+Built+MoneyPilot+—+Personal+Finance+Dashboard;🩺+Built+Sunnah+Cure+—+Healthcare+Booking+Platform;🏆+Codeforces+1678+%7C+2000%2B+problems+solved;📄+2×+IEEE+Xplore+Published+%7C+Blockchain+Research)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3800&pause=1200&color=A78BFA&center=true&vCenter=true&random=false&width=700&lines=🚀+Full+Stack+Engineer+—+2%2B+Years+%40+Technext+Limited;📊+Shipped+Greysheet+—+12M%2B+records+platform;🎧+Built+Enjoying+Mock+—+IELTS+Mock+Test+Platform;💰+Built+MoneyPilot+—+Personal+Finance+Dashboard;🩺+Built+Sunnah+Cure+—+Healthcare+Booking+Platform;🏆+Codeforces+1678+%7C+2000%2B+problems+solved;📄+2×+IEEE+Xplore+Published+%7C+Blockchain+Research)](https://git.io/typing-svg)
 
 <br/>
 
@@ -40,8 +40,10 @@ I've shipped features on **[Greysheet](https://greysheet.com)** — a 12M+ recor
 
 **🌍 Freelance**
 - `Netbios Tech` — bilingual WordPress company website for client (Frankfurt, Germany)
+- `ESMO BD Group` — bilingual food & beverage group website for client (Bangladesh)
 
 **🛠️ Personal projects shipped**
+- `Enjoying Mock` — IELTS mock test platform (all four modules)
 - `Sunnah Cure` — healthcare appointment booking platform
 - `MoneyPilot` — personal finance dashboard
 - `Pharma Nest BD` — online pharmacy system
@@ -59,7 +61,7 @@ I've shipped features on **[Greysheet](https://greysheet.com)** — a 12M+ recor
 
 <div align="center">
 
-<img width="100%" src="./assets/stats.svg" alt="2+ years at Technext, 2,000+ problems solved, Codeforces max 1678, 2 IEEE papers, 9 projects shipped, CGPA 3.80" />
+<img width="100%" src="./assets/stats.svg" alt="2+ years at Technext, 2,000+ problems solved, Codeforces max 1678, 2 IEEE papers, 11 projects shipped, CGPA 3.80" />
 
 </div>
 
@@ -151,6 +153,24 @@ Company website for **Netbios Tech UG**, a Frankfurt-based data center field ser
 [![Live](https://img.shields.io/badge/🌐_netbiostech.com-06182A?style=for-the-badge)](https://netbiostech.com/)
 
 </td>
+<td width="50%" valign="top">
+
+#### 🥤 [ESMO BD Group](https://staging-esmobd.vercel.app/) — Food & Beverage Group Website
+> Client Project · Bangladesh · Staging Preview
+
+Corporate website for **ESMO BD Group**, a Bangladeshi food and beverage group (coffee and tea, snacks, dairy and drinks). Built a bilingual, fully static site presenting **24 products** across 4 categories and 3 beverage brands.
+
+**Contributions**
+- 🛍️ Product catalog — category, brand & product pages, 27 recipes, search & drink tools
+- 🌐 Bilingual — English & Bengali (বাংলা) toggle on static pages
+- 🎨 Per-category design tokens & CSS-only motion, no animation library
+- ✅ 87 Playwright specs — accessibility (axe), links, i18n & forms
+
+`Next.js` `TypeScript` `Tailwind CSS` `Playwright` `i18n (EN / BN)`
+
+[![Live](https://img.shields.io/badge/🌐_staging--esmobd.vercel.app-8A5A00?style=for-the-badge)](https://staging-esmobd.vercel.app/)
+
+</td>
 </tr>
 </table>
 
@@ -240,6 +260,24 @@ Professional skincare brand with **20+ years** of industry expertise based in **
 <tr>
 <td width="50%" valign="top">
 
+#### 🎧 [Enjoying Mock](https://enjoying-mock.vercel.app/) — IELTS Mock Test Platform
+> Personal Project · Full Stack
+
+An **IELTS practice platform** covering all four modules — Listening, Reading, Writing and Speaking — on a timed, computer-delivered exam screen with Bangla help.
+
+**Highlights**
+- 📚 67 full Reading tests · 46 Listening tests · 511 Writing questions · 123 Speaking cue cards
+- ⏱️ Timed exam screen — highlighting, notes, server-side scoring & band estimates
+- 🔐 Supabase Auth & PostgreSQL with row-level security · admin test import
+- 🌐 Bangla (বাংলা) explanations · band calculator · progress tracking
+
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `TailwindCSS`
+
+[![Live](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://enjoying-mock.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
 #### 🩺 [Sunnah Cure](https://sunnah-cure.vercel.app/) — Healthcare Booking Platform
 > Personal Project · Full Stack
 
@@ -258,6 +296,8 @@ A holistic **diagnostic center appointment booking** platform combining Propheti
 [![Live](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://sunnah-cure.vercel.app/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 💰 [MoneyPilot](https://money-pilot-orcin.vercel.app/) — Finance Dashboard
@@ -277,8 +317,6 @@ Smart **personal finance dashboard** — take full control of your money by trac
 [![Live](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://money-pilot-orcin.vercel.app/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 🏥 [Pharma Nest BD](https://pharma-nest-bd.vercel.app/) — Online Pharmacy
@@ -298,6 +336,8 @@ A full-featured **online pharmacy platform** with product listings, smart search
 [![Live](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=vercel&logoColor=white)](https://pharma-nest-bd.vercel.app/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 📄 [Uni Cover Page Generator](https://cover-page-generator-blush.vercel.app/) — Utility Tool
