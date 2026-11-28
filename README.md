@@ -155,8 +155,8 @@ Company website for **Netbios Tech UG**, a Frankfurt-based data center field ser
 </td>
 <td width="50%" valign="top">
 
-#### 🥤 [ESMO BD Group](https://staging-esmobd.vercel.app/) — Food & Beverage Group Website
-> Client Project · Bangladesh · Staging Preview
+#### 🥤 [ESMO BD Group](https://esmo-bd.com/) — Food & Beverage Group Website
+> Client Project · Bangladesh
 
 Corporate website for **ESMO BD Group**, a Bangladeshi food and beverage group (coffee and tea, snacks, dairy and drinks). Built a bilingual, fully static site presenting **24 products** across 4 categories and 3 beverage brands.
 
@@ -168,7 +168,7 @@ Corporate website for **ESMO BD Group**, a Bangladeshi food and beverage group (
 
 `Next.js` `TypeScript` `Tailwind CSS` `Playwright` `i18n (EN / BN)`
 
-[![Live](https://img.shields.io/badge/🌐_staging--esmobd.vercel.app-8A5A00?style=for-the-badge)](https://staging-esmobd.vercel.app/)
+[![Live](https://img.shields.io/badge/🌐_esmo--bd.com-8A5A00?style=for-the-badge)](https://esmo-bd.com/)
 
 </td>
 </tr>
